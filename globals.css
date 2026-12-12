@@ -1,0 +1,29 @@
+@import "tailwindcss";
+
+/* ── Brand theme CSS variables (updated dynamically by BrandContext) ── */
+:root {
+  --brand-primary: #1e3a5f;
+  --brand-primary-light: rgba(30, 58, 95, 0.15);
+}
+
+@theme {
+  --color-brand-primary: var(--brand-primary);
+  --color-brand-hover: color-mix(in srgb, var(--brand-primary) 85%, black);
+}
+
+/* Disable Text Selection Globally */
+body {
+  user-select: none; /* Standard syntax */
+  -webkit-user-select: none; /* Safari */
+  -moz-user-select: none; /* Firefox */
+  -ms-user-select: none; /* IE10+/Edge */
+}
+
+/* Hide Content when Printing */
+@media print {
+  html, body {
+    display: none !important;
+    height: 0;
+    overflow: hidden;
+  }
+}
